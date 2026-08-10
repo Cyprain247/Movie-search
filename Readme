@@ -1,0 +1,40 @@
+# 🎬 MovieVerse
+
+MovieVerse is a modern movie search and discovery web application that allows users to search for movies, view movie information, and save their favorite movies for easy access later.
+
+The project was developed using **HTML5, CSS3, and JavaScript (ES6+)**, with the **OMDb API** used to retrieve movie information.
+
+---
+
+## 📌 Project Overview
+
+MovieVerse was developed as an IT/Web Development project to demonstrate the practical use of front-end web development technologies.
+
+The application provides users with an interactive interface where they can:
+
+- Search for movies by title
+- View movie posters and information
+- View movie ratings and release years
+- View detailed information about selected movies
+- Add movies to a Favorites list
+- Remove movies from Favorites
+- Keep Favorites stored in the browser
+- Navigate between the Home and Favorites sections
+- Use the application on desktop and mobile devices
+
+---
+
+## 🚀 Features
+
+### 🔎 Movie Search
+
+Users can enter a movie title into the search field to retrieve matching movies from the OMDb database.
+
+Example:
+
+```text
+Batman
+Avatar
+Inception
+Titanic
+Interstellar

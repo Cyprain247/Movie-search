@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MovieVerse - Search and discover your favorite movies.">
+    <title>MovieVerse | Movie Search App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body> 
+
+    <!-- ===========================
+         HEADER
+    ============================ -->
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#" class="logo">
+                🎬 <span>MovieVerse</span>
+            </a>
+
+            <div class="nav-menu">
+
+                <button class="nav-btn active" id="homeBtn">
+                    Home
+                </button>
+
+                <button class="nav-btn" id="favoritesBtn">
+                    ❤️ Favorites
+                    <span id="favoriteCount">0</span>
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ===========================
+         MAIN CONTENT
+    ============================ -->
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+               <!-- Movie Background -->
+    <img
+        src="/movie-bg.jpg"
+        alt=""
+        class="hero-background"
+    >
+
+    <!-- Dark Netflix-style overlay -->
+    <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <p class="hero-subtitle">
+                    Discover thousands of amazing movies
+                </p>
+
+                <h1>
+                    Find Your Next
+                    <span>Favorite Movie</span>
+                </h1>
+
+                <p class="hero-text">
+                    Search by title, explore movie information,
+                    and save your favorites.
+                </p>
+
+
+                <!-- Search Form -->
+
+                <form id="searchForm" class="search-container">
+
+                    <input
+                        type="search"
+                        id="searchInput"
+                        placeholder="Search for a movie..."
+                        autocomplete="off"
+                        required>
+
+                    <button type="submit">
+                        Search
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <!-- Movie Results -->
+
+        <section class="movies-section">
+
+            <div class="section-header">
+
+                <h2 id="sectionTitle">
+                    Popular Movies
+                </h2>
+
+                <p id="resultCount"></p>
+
+            </div>
+
+
+            <!-- Loading -->
+
+            <div id="loader" class="hidden">
+
+                <div class="spinner"></div>
+
+                <p>Searching movies...</p>
+
+            </div>
+
+
+            <!-- Error Message -->
+
+            <div id="messageContainer" class="hidden">
+
+                <h3 id="messageTitle">
+                    Movie Not Found
+                </h3>
+
+                <p id="messageText">
+                    Please try another movie title.
+                </p>
+
+            </div>
+
+
+            <!-- Movie Cards -->
+
+            <div class="movie-grid" id="movieGrid">
+
+                <!-- JavaScript will generate movie cards here -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ===========================
+         MOVIE DETAILS MODAL
+    ============================ -->
+
+    <div class="modal hidden" id="movieModal">
+
+        <div class="modal-content">
+
+            <button class="close-btn" id="closeModal">
+                &times;
+            </button>
+
+            <div id="modalBody">
+
+                <!-- Movie Details -->
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- ===========================
+         FOOTER
+    ============================ -->
+
+    <footer>
+
+    <h3>MovieVerse</h3>
+
+    <p>
+        Search • Discover • Save
+    </p>
+
+    <p>
+        © 2026 MovieVerse. All Rights Reserved.
+    </p>
+
+</footer>
+
+
+<!-- Toast Notification -->
+<div id="toast" class="toast">
+    <span id="toastMessage"></span>
+</div>
+
+
+<!-- JavaScript -->
+<script type="module" src="/app.js"></script>
+<script type="module" src="/api.js"></script>
+<script type="module" src="/favorites.js"></script>
+<script type="module" src="/ui.js"></script>
+<script type="module" src="/toast.js"></script>
+
+</body>
+
+</html>
